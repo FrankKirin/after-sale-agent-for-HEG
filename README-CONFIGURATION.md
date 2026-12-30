@@ -10,8 +10,8 @@
 
 1. **复制配置文件**到项目根目录：
    ```bash
-   cp /Users/frank/.opencode/plan/.env.dev /Users/frank/Documents/customer_service_aiagent/.env.dev
-   cp /Users/frank/.opencode/plan/.env.prod /Users/frank/Documents/customer_service_aiagent/.env.prod
+   cp /Users/frank/.opencode/plan/.env.dev /Users/frank/Documents/after-sale-agent-for-HEG/.env.dev
+   cp /Users/frank/.opencode/plan/.env.prod /Users/frank/Documents/after-sale-agent-for-HEG/.env.prod
    ```
 
 2. **填写API Key**：

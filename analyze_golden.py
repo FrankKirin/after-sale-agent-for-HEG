@@ -53,7 +53,7 @@ def assess_quality(case):
     return issues
 
 def main():
-    filepath = '/Users/frank/Documents/customer_service_aiagent/rag/eval/golden_set.jsonl'
+    filepath = '/Users/frank/Documents/after-sale-agent-for-HEG/rag/eval/golden_set.jsonl'
     cases = load_golden_set(filepath)
     print(f"Total cases: {len(cases)}")
     

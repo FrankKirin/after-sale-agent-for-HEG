@@ -62,7 +62,7 @@ def find_semantic_duplicates(cases):
     return duplicates
 
 def main():
-    filepath = '/Users/frank/Documents/customer_service_aiagent/rag/eval/golden_set.jsonl'
+    filepath = '/Users/frank/Documents/after-sale-agent-for-HEG/rag/eval/golden_set.jsonl'
     cases = load_cases(filepath)
     
     print(f"Total cases: {len(cases)}")

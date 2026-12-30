@@ -15,9 +15,9 @@ def is_low_quality(case):
     return False
 
 def main():
-    input_path = '/Users/frank/Documents/customer_service_aiagent/rag/eval/golden_set.jsonl'
-    output_path = '/Users/frank/Documents/customer_service_aiagent/rag/eval/golden_set_clean.jsonl'
-    backup_path = '/Users/frank/Documents/customer_service_aiagent/rag/eval/golden_set_backup.jsonl'
+    input_path = '/Users/frank/Documents/after-sale-agent-for-HEG/rag/eval/golden_set.jsonl'
+    output_path = '/Users/frank/Documents/after-sale-agent-for-HEG/rag/eval/golden_set_clean.jsonl'
+    backup_path = '/Users/frank/Documents/after-sale-agent-for-HEG/rag/eval/golden_set_backup.jsonl'
     
     # Read all cases
     with open(input_path, 'r', encoding='utf-8') as f:
